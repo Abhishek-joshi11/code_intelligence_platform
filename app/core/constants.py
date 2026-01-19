@@ -1,0 +1,5 @@
+SUPPORTED_LANGUAGES = ["python"]
+DEFAULT_ENCODING = "utf-8"
+
+MAX_FILE_SIZE_MB = 5
+
